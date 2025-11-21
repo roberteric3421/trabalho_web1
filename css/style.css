@@ -54,6 +54,7 @@ nav ul li a:hover {
   color: #f4c10f;
 }
 
+
 /* Página inicial */
 .pagina1 {
   height: 85vh;
@@ -187,6 +188,45 @@ form button {
 
 form button:hover {
   background-color: #d9aa0c;
+}
+.escolha-container {
+    width: 100%;
+    max-width: 600px;
+    margin: 40px auto;
+    text-align: center;
+}
+
+.escolha-container h2 {
+    margin-bottom: 20px;
+    font-size: 24px;
+}
+
+.escolha-box {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.opcao {
+    flex: 1;
+    background: #fff;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0px 0px 10px rgba(0,0,0,0.15);
+    text-decoration: none;
+    color: #000;
+    border: 2px solid transparent;
+    transition: .3s;
+}
+
+.opcao:hover {
+    border-color: #e6b800;
+    transform: scale(1.03);
+}
+
+.opcao h3 {
+    margin-bottom: 10px;
+    color: #e6b800;
 }
 
 /* Rodapé */
