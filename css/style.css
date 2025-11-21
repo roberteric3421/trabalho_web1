@@ -12,6 +12,13 @@ body {
 }
 
 /* Cabeçalho */
+.logo {
+    text-decoration: none;
+    color: inherit;
+    font-size: 24px;
+    color: yellow;
+}
+
 header {
   background-color: #111;
   color: white;
